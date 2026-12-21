@@ -16,6 +16,8 @@ A CPU-sized, authentic, cheat-resistant Terminal-Bench data mining and causal in
 | Harbor Docker `oracle` | `solution/solve.sh` (54s) | 1 | 1 | **`1.000`** | `check-verifier-output.py` OK (`ctrf.json` valid) |
 | Harbor Docker `nop` | Starter T-Learner (37s) | 1 | 0 | **`0.000`** | `check-verifier-output.py` OK (`ctrf.json` valid) |
 | Harbor Docker `codex` | `openai/gpt-6-astra` (`reasoning_effort=medium`) | 3 | 1 | **`0.333`** | `check-verifier-output.py` OK (0 errors/timeouts; 2 genuine statistical/OPE failures, 1 independent pass) |
+| Harbor Docker `codex` | `deepseek-v4.1-flash` (`reasoning_effort=high`, Official Tier-2) | 3 | 0 | **`0.000`** | `check-verifier-output.py` OK (3/3 `AgentTimeoutError` stuck on DR/R-learner/stratification) |
+| Harbor Docker `codex` | `deepseek-v4-pro` (`reasoning_effort=high`) | 3 | 0 | **`0.000`** | `check-verifier-output.py` OK (3/3 `AgentTimeoutError` after discovering bilinear latent structure) |
 
 ## Key Files
 
@@ -23,4 +25,4 @@ A CPU-sized, authentic, cheat-resistant Terminal-Bench data mining and causal in
 - Task metadata & README: [`tasks/mathematical-sciences/statistics/proximal-uplift-bridge/README.md`](tasks/mathematical-sciences/statistics/proximal-uplift-bridge/README.md), [`task.toml`](tasks/mathematical-sciences/statistics/proximal-uplift-bridge/task.toml)
 - Reference solution (Oracle): [`tasks/mathematical-sciences/statistics/proximal-uplift-bridge/solution/solve.sh`](tasks/mathematical-sciences/statistics/proximal-uplift-bridge/solution/solve.sh)
 - Authoring report & failure analysis: [`authoring/README.md`](tasks/mathematical-sciences/statistics/proximal-uplift-bridge/authoring/README.md), [`authoring/failure_analysis/gpt-6-astra.md`](tasks/mathematical-sciences/statistics/proximal-uplift-bridge/authoring/failure_analysis/gpt-6-astra.md)
-- Scrubbed Harbor trajectories (`23.92 MB`, 157 files): [`authoring/evidence/trajectories.zip`](tasks/mathematical-sciences/statistics/proximal-uplift-bridge/authoring/evidence/trajectories.zip)
+- Scrubbed Harbor trajectories (`32.85 MB`, 285 files, 3 models × 3 runs + oracle + nop): [`authoring/evidence/trajectories.zip`](tasks/mathematical-sciences/statistics/proximal-uplift-bridge/authoring/evidence/trajectories.zip)
